@@ -1,0 +1,142 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #141a1b 0%, #303538 100%); 
+    color: #212121;
+    margin: 0;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    background-color: #2b2020;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1); 
+    transition: all 0.3s ease;
+}
+
+.container:hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15); 
+}
+
+
+h1 {
+    text-align: center;
+    color: #00796b; 
+    margin-bottom: 40px;
+    font-size: 2.5em;
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+h1::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: #00bcd4; 
+    border-radius: 2px;
+}
+
+
+.data-section {
+    margin-bottom: 35px;
+    padding: 25px;
+    background-color: #f7f9fb;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease;
+}
+
+.data-section:hover {
+    transform: translateY(-5px); 
+}
+
+.data-section h2 {
+    font-size: 1.5em;
+    color: #455a64; 
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 2px dashed #cfd8dc;
+    display: flex;
+    align-items: center;
+}
+
+.data-section h2 .icon {
+    margin-right: 12px;
+    font-size: 1.4em;
+    color: #00796b; /* Warna ikon utama */
+}
+
+/* --- Data Item Styling --- */
+.data-item {
+    display: flex;
+    padding: 10px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.data-item:last-child {
+    border-bottom: none;
+}
+
+.label {
+    font-weight: 600;
+    color: #00796b; /* Warna label yang kuat */
+    min-width: 200px; /* Jaga label tetap rapi */
+    margin-right: 15px;
+}
+
+.value {
+    flex-grow: 1;
+    color: #424242;
+    font-weight: 400;
+}
+
+/* --- Specific Color Tints for Sections --- */
+
+/* Pendidikan */
+.education-info {
+    background-color: #f1f8e9; /* Latar belakang hijau muda */
+}
+.education-info h2 .icon,
+.education-info .label {
+    color: #388e3c; /* Hijau tua */
+}
+
+/* Kontak Tambahan */
+.additional-contact {
+    background-color: #fff3e0; /* Latar belakang oranye muda */
+}
+.additional-contact h2 .icon,
+.additional-contact .label {
+    color: #f57c00; /* Oranye tua */
+}
+
+/* --- Responsive Design for Mobile --- */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px 15px;
+        margin-top: 20px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+    .data-item {
+        flex-direction: column; /* Ubah ke vertikal di layar kecil */
+    }
+    .label {
+        min-width: 100%;
+        margin-bottom: 5px;
+    }
+}
